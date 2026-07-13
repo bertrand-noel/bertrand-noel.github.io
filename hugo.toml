@@ -1,7 +1,7 @@
 baseURL = 'https://bertrand-noel.dev/'
 locale = 'en-us'
 title = 'Bertrand NOEL'
-theme: "PaperMod"
+theme = "PaperMod"
 [caches]
   [caches.images]
     dir = ':cacheDir/images'
